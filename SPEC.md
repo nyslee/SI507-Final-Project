@@ -44,7 +44,7 @@ The original CSV files are preserved without modification.
 12. If no breeds satisfy the required conditions, return an empty result
     with an explanatory message.
 
-## Planned Interaction Modes
+## Interaction Modes
 
 1. Search for a breed and view its details.
 2. Find breeds matching species, weight, and temperament preferences.

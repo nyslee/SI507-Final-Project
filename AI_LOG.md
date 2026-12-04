@@ -97,3 +97,23 @@ performance on larger datasets.
 
 I kept the measured results and limitations in SPEC.md so the
 performance claims reflect what was actually tested.
+
+## 2026-12-04 — Submission preparation and fresh-clone verification
+
+### Request
+I asked ChatGPT to review the updated submission requirements,
+help draft the proposal/check-in, and guide final-project verification.
+
+### Kept and reasoning
+I kept the existing project design and used actual pytest output
+as progress evidence. I stated A as my target grade, while recognizing
+that the final rubric assessment depends on the submitted evidence.
+
+I followed the fresh-clone verification process to check that the
+repository works independently of my original project folder.
+
+### Verification
+I cloned the GitHub repository into a new folder, created a new
+virtual environment, and installed dependencies from requirements.txt.
+All 44 tests passed. The Streamlit app loaded 250 dog records and
+67 cat records, and all three interaction modes worked.
